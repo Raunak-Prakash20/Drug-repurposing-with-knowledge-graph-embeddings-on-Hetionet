@@ -1,0 +1,10 @@
+rdkit
+scikit-learn
+lightgbm
+pandas
+numpy
+scipy
+matplotlib
+shap
+joblib
+polite-http

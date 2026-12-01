@@ -1,0 +1,29 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+.venv/
+venv/
+
+# Local environment license notices
+.licenses/
+
+# Large raw API dumps & serialized models (exceeds GitHub 100 MB limit; reproducible via src/)
+data/raw/*
+!data/raw/.gitkeep
+models/*.joblib
+!models/.gitkeep
+
+# Temporary report helper CSV
+reports/top12_for_grid.csv
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,28 @@
+{
+  "egfr": {
+    "target": "EGFR (CHEMBL203)",
+    "n_molecules": 11783,
+    "n_positives": 7797,
+    "positive_rate": 0.6617160315709072,
+    "best_model": "RandomForest",
+    "holdout_roc_auc": 0.8992382483663502,
+    "holdout_pr_auc": 0.9491712078735349,
+    "cv_roc_auc_mean": 0.9265359144715388,
+    "cv_roc_auc_std": 0.017801854556384437,
+    "cv_pr_auc_mean": 0.9619265637399679,
+    "cv_pr_auc_std": 0.009051626895141341
+  },
+  "herg": {
+    "target": "hERG (CHEMBL240)",
+    "n_molecules": 12043,
+    "n_positives": 6223,
+    "positive_rate": 0.5167317113675994,
+    "best_model": "RandomForest",
+    "holdout_roc_auc": 0.8569494472736305,
+    "holdout_pr_auc": 0.8714616536069291,
+    "cv_roc_auc_mean": 0.8593345845977238,
+    "cv_roc_auc_std": 0.003989595247077644,
+    "cv_pr_auc_mean": 0.8704851814913119,
+    "cv_pr_auc_std": 0.004898396144262033
+  }
+}
